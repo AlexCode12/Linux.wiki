@@ -9,3 +9,5 @@ ls: ls står för list och den kan hjälpa dig att se vem som har skapat en fil 
 killall: killall kan användas för att stänga ner program. Tex killall -wait vilket gör så att datorn väntar på att det valda programmet ska dö av sig själv.
 
 History: Visar din historik. Utöver detta så kan man använda !(nr för kommandot) för att upprepa kommandot.
+
+Fg: Startar upp en tidigare stängd process.
