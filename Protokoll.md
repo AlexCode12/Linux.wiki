@@ -19,8 +19,15 @@ Domain name system.
 Översätter IP-adresser till domäner. Tack vare det kan vi skriva google.com istället för (insert IP-adress here).
 
 * Portar
-Portar används för att 
-Http använder port 80, Skype likaså.
+Portar används som en adress som i praktiken visar vilken process på en viss dator datapakten hänför sig till.
+20: File Transfer Protocol (FTP) Data Transfer
+21: File Transfer Protocol (FTP) Command Control
+22: Secure Shell (SSH) Secure Login
+25: Simple Mail Transfer Protocol (SMTP)
+53: Domain Name System (DNS)
+80: Hypertext Transfer Protocol (HTTP)
+119: Network News Transfer Protocol (NNTP)
+443: HTTP Secure (HTTPS) HTTP over TLS/SSL
 
 * WiFi/Säkerhet
 Wifi är trådlöst nätverk. WPA, Wi-Fi Protected Access. WPA2 är nuvarande standard, med WPA3 som kommande standard. 
