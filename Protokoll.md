@@ -2,8 +2,8 @@
 * * Http
 * Http, förkortning för Hypertext Transfer Protocol. Används för att överföra information mellan webbplatser. Är ett s efter http betyder det att anslutningen är krypterad, Hypertext Transfer Protocol Secure. 
 
-* * tcp/ip
-* Tcp, förkortning för Transmission Control Protocol. server
+*  tcp/ip
+*Transmission Control Protocol (TCP) är ett förbindelseorienterat dataöverföringsprotokoll som används för huvuddelen av all kommunikation över Internet.
 * IP, förkortning för Internet Protocol. Vad datorn "heter", dess ID. Ipv4 och Ipv6. Skillnaden? 32-bit mot 128-bit
 
 * * mysql
